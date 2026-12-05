@@ -1,7 +1,7 @@
 {
   "name": "rene-explorer",
   "displayName": "René Explorer",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "La méthode de recherche de René Explorer pour Claude : chercher, ouvrir le dossier, lire chaque pièce, calculer et citer ses sources, avec les outils de René Explorer installé sur votre ordinateur (lecture seule).",
   "author": {
     "name": "René Explorer",
@@ -16,5 +16,10 @@
     "local",
     "factures",
     "devis"
-  ]
+  ],
+  "repository": "https://github.com/dshot42/autograph-claude-plugin",
+  "privacyPolicyUrl": "https://reneexplorer.com/confidentialite/",
+  "termsOfServiceUrl": "https://reneexplorer.com/cgv/",
+  "supportUrl": "https://reneexplorer.com/mentions-legales/",
+  "documentationUrl": "https://github.com/dshot42/autograph-claude-plugin#readme"
 }
