@@ -16,5 +16,10 @@
     "local",
     "factures",
     "devis"
-  ]
+  ],
+  "repository": "https://github.com/dshot42/autograph-claude-plugin",
+  "privacyPolicyUrl": "https://autographbrain.com/confidentialite/",
+  "termsOfServiceUrl": "https://autographbrain.com/cgv/",
+  "supportUrl": "https://autographbrain.com/#faq",
+  "documentationUrl": "https://github.com/dshot42/autograph-claude-plugin#readme"
 }
