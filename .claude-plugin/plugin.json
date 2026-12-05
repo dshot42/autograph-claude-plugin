@@ -1,7 +1,7 @@
 {
   "name": "autograph",
   "displayName": "AutoGraph",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "description": "Vos documents, mails et archives dans Claude : Claude y cherche de lui-même pour toute question sur vos clients, projets, factures ou fichiers, depuis l'index AutoGraph installé sur votre ordinateur (lecture seule).",
   "author": {
     "name": "AutoGraph",
@@ -16,10 +16,5 @@
     "local",
     "factures",
     "devis"
-  ],
-  "network": {
-    "hosts": [
-      "127.0.0.1"
-    ]
-  }
+  ]
 }
