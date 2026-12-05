@@ -1,8 +1,8 @@
 {
   "name": "rene-explorer",
   "displayName": "René Explorer",
-  "version": "1.5.0",
-  "description": "Vos documents, mails et archives dans Claude : Claude y cherche de lui-même pour toute question sur vos clients, projets, factures ou fichiers, depuis l'index René Explorer installé sur votre ordinateur (lecture seule).",
+  "version": "1.5.1",
+  "description": "La méthode de recherche de René Explorer pour Claude : chercher, ouvrir le dossier, lire chaque pièce, calculer et citer ses sources, avec les outils de René Explorer installé sur votre ordinateur (lecture seule).",
   "author": {
     "name": "René Explorer",
     "url": "https://reneexplorer.com"
@@ -16,10 +16,5 @@
     "local",
     "factures",
     "devis"
-  ],
-  "network": {
-    "hosts": [
-      "127.0.0.1"
-    ]
-  }
+  ]
 }

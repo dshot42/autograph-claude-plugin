@@ -24,4 +24,4 @@ des archives de l'utilisateur, construit sur son ordinateur.
    (même titre, années différentes), répondre pour chacun ou demander lequel. Si les pièces ne contiennent pas la
    réponse, le dire : ne rien inventer.
 
-`rene_ask` fait répondre le modèle local de René Explorer : ne l'utiliser que si l'utilisateur le demande.
+`rene_ask` fait rédiger la réponse par un autre modèle que Claude, le modèle local de René Explorer exécuté par Ollama sur l'ordinateur de l'utilisateur : ne l'utiliser que si l'utilisateur le demande explicitement.
