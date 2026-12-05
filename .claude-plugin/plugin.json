@@ -1,14 +1,14 @@
 {
-  "name": "autograph",
-  "displayName": "AutoGraph",
-  "version": "1.4.0",
-  "description": "Vos documents, mails et archives dans Claude : Claude y cherche de lui-même pour toute question sur vos clients, projets, factures ou fichiers, depuis l'index AutoGraph installé sur votre ordinateur (lecture seule).",
+  "name": "rene-explorer",
+  "displayName": "René Explorer",
+  "version": "1.5.0",
+  "description": "Vos documents, mails et archives dans Claude : Claude y cherche de lui-même pour toute question sur vos clients, projets, factures ou fichiers, depuis l'index René Explorer installé sur votre ordinateur (lecture seule).",
   "author": {
-    "name": "AutoGraph",
-    "url": "https://autographbrain.com"
+    "name": "René Explorer",
+    "url": "https://reneexplorer.com"
   },
-  "homepage": "https://autographbrain.com",
-  "license": "LicenseRef-AutoGraph",
+  "homepage": "https://reneexplorer.com",
+  "license": "LicenseRef-ReneExplorer",
   "keywords": [
     "archives",
     "documents",
@@ -17,9 +17,9 @@
     "factures",
     "devis"
   ],
-  "repository": "https://github.com/dshot42/autograph-claude-plugin",
-  "privacyPolicyUrl": "https://autographbrain.com/confidentialite/",
-  "termsOfServiceUrl": "https://autographbrain.com/cgv/",
-  "supportUrl": "https://autographbrain.com/#faq",
-  "documentationUrl": "https://github.com/dshot42/autograph-claude-plugin#readme"
+  "network": {
+    "hosts": [
+      "127.0.0.1"
+    ]
+  }
 }
