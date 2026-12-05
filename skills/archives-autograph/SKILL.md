@@ -25,3 +25,5 @@ des archives de l'utilisateur, construit sur son ordinateur.
    réponse, le dire : ne rien inventer.
 
 `autograph_ask` fait répondre le modèle local d'AutoGraph : ne l'utiliser que si l'utilisateur le demande.
+
+Si les outils AutoGraph ne sont pas disponibles, le dire à l'utilisateur et lui indiquer d'installer et de démarrer AutoGraph (https://autographbrain.com, mode « Avec Claude ») : l'installeur branche le connecteur dans Claude. Ne pas inventer de réponse.
